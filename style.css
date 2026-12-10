@@ -200,8 +200,8 @@ main, footer {
     display: none;
 }
 
-/* Fade transition animations scoped to .fade-transitions */
-.fade-transitions .logo-container .logo-outline {
+/* Fade transition animations scoped to .fade-transitions .splash */
+.fade-transitions .splash .logo-container .logo-outline {
     display: block;
     position: absolute;
     top: 0;
@@ -213,8 +213,8 @@ main, footer {
     animation: outlineFade 4s ease-in-out forwards;
 }
 
-.fade-transitions .logo-container .logo-svg,
-.fade-transitions .logo-container .logo-fade {
+.fade-transitions .splash .logo-container .logo-svg,
+.fade-transitions .splash .logo-container .logo-fade {
     width: 12.5rem;
     opacity: 0;
     animation: logoTransition 4s ease-in-out forwards, scaleDown 2s ease-in-out 4s forwards;
@@ -249,7 +249,7 @@ main, footer {
     }
 }
 
-.fade-transitions .intro {
+.fade-transitions .splash .intro {
     opacity: 0;
     animation: fadeIn 3s ease-in 6s forwards;
 }
@@ -264,18 +264,18 @@ main, footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .logo-container .logo-outline {
+    .splash .logo-container .logo-outline {
         display: none !important;
     }
-    .logo-container .logo-svg,
-    .logo-container .logo-fade {
+    .splash .logo-container .logo-svg,
+    .splash .logo-container .logo-fade {
         opacity: 1 !important;
         width: 10rem !important;
         max-width: 10rem !important;
         animation: none !important;
     }
-    .intro,
-    .fade-transitions .intro {
+    .splash .intro,
+    .fade-transitions .splash .intro {
         opacity: 1 !important;
         animation: none !important;
     }
