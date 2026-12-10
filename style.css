@@ -33,11 +33,21 @@ main, footer {
 
 .header {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .8rem;
     margin: 0 auto;
     max-width: 42rem;
     padding: .8rem 1.5rem .8rem 1.5rem;
+    margin-top: 2rem;
+}
+
+@media (min-width: 21rem) {
+    .header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
 }
 
 .header .logo-container {
@@ -80,11 +90,15 @@ main, footer {
     display: inline-flex;
 }
 
+.primary-nav {
+    display: flex;
+    gap: 1rem;
+}
+
 .primary-nav a {
     color: #555;
     font-size: .8rem;
     text-decoration: none;
-    padding: 0 0 0 1rem;
 }
 
 .content-area {
@@ -100,12 +114,11 @@ main, footer {
 
 .splash {
     min-height: 56rem;
-    padding-top: 4rem;
 }
 
 .hero {
     margin: 0 auto;
-    margin-top: 2rem;
+    margin-top: 6rem;
     max-width: 28rem;
     text-align: center;
 }
