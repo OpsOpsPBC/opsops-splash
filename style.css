@@ -24,7 +24,6 @@ hr {
 
 main, footer {
     margin: 0 auto;
-    margin: 0 2rem;
 }
 
 .btn {
@@ -34,12 +33,21 @@ main, footer {
 
 .header {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .8rem;
     margin: 0 auto;
-    max-width: 76rem;
-    padding: .8rem 0 .8rem 0;
-    border-bottom: 1px solid #D8D8D8;
+    max-width: 42rem;
+    padding: .8rem 1.5rem .8rem 1.5rem;
+    margin-top: 2rem;
+}
+
+@media (min-width: 21rem) {
+    .header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
 }
 
 .header .logo-container {
@@ -82,17 +90,22 @@ main, footer {
     display: inline-flex;
 }
 
+.primary-nav {
+    display: flex;
+    gap: 1rem;
+}
+
 .primary-nav a {
     color: #555;
     font-size: .8rem;
     text-decoration: none;
-    padding: 0 0 0 1rem;
 }
 
 .content-area {
     margin: 0 auto;
     margin-top: 4rem;
     max-width: 42rem;
+    padding: .8rem 1.5rem .8rem 1.5rem;
 }
 
 .long-form {
@@ -101,12 +114,11 @@ main, footer {
 
 .splash {
     min-height: 56rem;
-    padding-top: 4rem;
 }
 
 .hero {
     margin: 0 auto;
-    margin-top: 2rem;
+    margin-top: 6rem;
     max-width: 28rem;
     text-align: center;
 }
@@ -271,10 +283,9 @@ footer {
     max-width: 42rem;
     margin-top: 6rem;
     margin-bottom: 4rem;
-    padding: 2rem;
+    padding: .8rem 1.5rem .8rem 1.5rem;
     display: flex;
     justify-content: space-between;
-    border-top: 1px solid #dbdbdb;
 }
 
 footer section {
