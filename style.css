@@ -109,6 +109,11 @@ main, footer {
 
 .long-form {
     max-width: 32rem;
+    line-height: 1.5;
+}
+
+.long-form li + li {
+    margin-top: 0.5rem;
 }
 
 .splash {
