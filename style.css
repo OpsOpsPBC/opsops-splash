@@ -65,7 +65,8 @@ main, footer {
     width: 1.8rem;
 }
 
-.header .logo-container .logo img {
+.header .logo-container .logo img,
+.header .logo-container .logo svg {
     width: 100%;
     height: auto;
 }
@@ -118,7 +119,7 @@ main, footer {
 
 .hero {
     margin: 0 auto;
-    margin-top: 6rem;
+    margin-top: 2rem;
     max-width: 28rem;
     text-align: center;
 }
@@ -185,7 +186,8 @@ main, footer {
     transform: rotate(-1deg);
 }
 
-.logo-container img {
+.logo-container img,
+.logo-container svg {
     display: block;
     width: 10rem;
     max-width: 100%;
