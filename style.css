@@ -180,10 +180,10 @@ main, footer {
     border-top: .5px solid #D8D8D8;
     padding-top: 1.75rem;
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
-        "company connect"
-        "initiatives emblem";
+        "company initiatives"
+        "connect emblem";
     gap: 1.5rem 1rem;
     align-items: start;
 }
@@ -228,7 +228,7 @@ main, footer {
 
 .footer-emblem {
     grid-area: emblem;
-    justify-self: end;
+    justify-self: start;
     display: block;
     width: 6.25rem;
     aspect-ratio: 203 / 300;
