@@ -12,6 +12,7 @@ body {
     margin: 0;
     font-family: 'IBM Plex Sans', sans-serif;
     color: #222;
+    background: #DCE2E8;
 }
 
 hr {
@@ -35,9 +36,9 @@ main, footer {
     align-items: flex-start;
     gap: .8rem;
     margin: 0 auto;
-    max-width: 42rem;
+    max-width: 80rem;
     padding: .8rem 1.5rem .8rem 1.5rem;
-    margin-top: 2rem;
+    margin-top: .4rem;
 }
 
 @media (min-width: 21rem) {
@@ -103,7 +104,7 @@ main, footer {
 .content-area {
     margin: 0 auto;
     margin-top: 4rem;
-    max-width: 42rem;
+    max-width: 62rem;
     padding: .8rem 1.5rem .8rem 1.5rem;
 }
 
@@ -172,7 +173,7 @@ main, footer {
     flex-direction: column;
     gap: 1.5rem;
     margin: 6rem auto 4rem auto;
-    max-width: 42rem;
+    max-width: 62rem;
     padding: 0 1.5rem .8rem 1.5rem;
 }
 
@@ -190,6 +191,7 @@ main, footer {
 
 .footer-columns {
     display: contents;
+    max-width: 32rem;
 }
 
 .footer-col-company { grid-area: company; }
@@ -265,7 +267,7 @@ main, footer {
     font-family: 'IBM Plex Serif', 'IBM Plex Sans', serif;
 }
 
-@media (min-width: 42rem) {
+@media (min-width: 62rem) {
     .footer-main {
         display: flex;
         flex-direction: row;
@@ -275,10 +277,16 @@ main, footer {
     }
 
     .footer-columns {
-        display: flex;
-        flex-direction: row;
-        align-items: flex-start;
+        flex: 1;
+        min-width: 0;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: start;
         gap: 2.75rem;
+    }
+
+    .footer-col {
+        grid-area: auto;
     }
 
     .footer-emblem {
