@@ -231,6 +231,9 @@
         color: var(--color-text-strong);
         text-decoration: none;
         font-size: 0.8rem;
+        border: 0.5px solid rgb(122, 122, 122);
+        border-radius: 0.2rem;
+        padding: 0.8rem;
     }
 
     .projects span {
