@@ -187,6 +187,7 @@ main, footer {
         "connect emblem";
     gap: 1.5rem 1rem;
     align-items: start;
+    margin-bottom: 2rem;
 }
 
 .footer-columns {
