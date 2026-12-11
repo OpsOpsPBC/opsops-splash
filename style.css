@@ -193,6 +193,14 @@
     .btn {
         display: inline-block;
         margin-top: var(--space-md);
+        color: #fff;
+        background: #222;
+        text-decoration: none;
+        padding: .4rem .8rem;
+        border-radius: .28rem;
+        line-height: 1.4;
+        font-size: .8rem;
+        font-weight: 500;
     }
 
     /* Splash intro */
