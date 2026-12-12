@@ -48,6 +48,11 @@ jobs:
         if: hashFiles('package.json') != ''
         run: npm run build --if-present
 
+      - name: Cache-bust CSS
+        run: |
+          CSS_HASH=$(sha256sum "${{ env.BUILD_DIR }}/style.css" | cut -c1-8)
+          sed -i "s|href=\"style.css\"|href=\"style.css?v=${CSS_HASH}\"|g" "${{ env.BUILD_DIR }}"/*.html
+
       - name: Create deployment archive
         run: |
           if [ ! -d "${{ env.BUILD_DIR }}" ]; then
