@@ -137,6 +137,10 @@
         margin-top: 0.4rem;
     }
 
+    .site-head .section-container {
+        align-items: baseline;
+    }
+
     .brand {
         margin: 0;
         display: inline-flex;
