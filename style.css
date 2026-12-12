@@ -300,15 +300,23 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+        .vine-container,
+        .vine-svg,
+        .vine-stem,
+        .vine-tendril,
+        .vine-leaf {
+            animation: none !important;
+            transition: none !important;
+        }
+
         .vine-stem,
         .vine-tendril {
-            stroke-dashoffset: 0;
-            animation: none;
+            stroke-dashoffset: 0 !important;
         }
+
         .vine-leaf {
-            opacity: 1;
-            transform: scale(1);
-            animation: none;
+            opacity: 1 !important;
+            transform: scale(1) !important;
         }
     }
 
